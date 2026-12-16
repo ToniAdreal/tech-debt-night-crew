@@ -1,0 +1,10 @@
+{"at":"2026-12-16T18:42:46.249Z","event":"run_started","target":"fixtures/sample-target"}
+{"at":"2026-12-16T18:42:46.301Z","event":"scan_complete","files":3}
+{"at":"2026-12-16T18:42:46.301Z","event":"sonar_checked","source":"local-fallback","gate":"UNKNOWN","issues":0}
+{"at":"2026-12-16T18:42:51.746Z","event":"fixes_verified","receipts":6,"accepted":6}
+{"at":"2026-12-16T18:42:51.748Z","event":"run_complete","report":"MORNING_REPORT.md"}
+{"at":"2026-12-16T18:44:20.421Z","event":"run_started","target":"fixtures/sample-target"}
+{"at":"2026-12-16T18:44:20.426Z","event":"scan_complete","files":3}
+{"at":"2026-12-16T18:44:20.427Z","event":"sonar_checked","source":"local-fallback","gate":"UNKNOWN","issues":0}
+{"at":"2026-12-16T18:44:44.685Z","event":"fixes_verified","receipts":6,"accepted":6}
+{"at":"2026-12-16T18:44:44.686Z","event":"run_complete","report":"MORNING_REPORT.md"}

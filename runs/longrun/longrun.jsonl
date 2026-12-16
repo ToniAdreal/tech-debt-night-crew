@@ -1,0 +1,5 @@
+{"at":"2026-12-16T18:42:46.248Z","event":"longrun_started","target":"fixtures/sample-target","cycleMs":600000,"pid":14071}
+{"at":"2026-12-16T18:42:51.748Z","event":"cycle_complete","cycle":1,"receipts":6,"findings":8}
+{"at":"restart-marker"}
+{"at":"2026-12-16T18:44:20.420Z","event":"longrun_started","target":"fixtures/sample-target","cycleMs":600000,"pid":14890}
+{"at":"2026-12-16T18:44:44.686Z","event":"cycle_complete","cycle":1,"receipts":6,"findings":8}

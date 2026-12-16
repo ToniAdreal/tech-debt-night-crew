@@ -46,8 +46,12 @@ debt-laden source text.
 
 ## SonarQube Cloud
 
-- Project: _link added after import_
-- Quality gate on `main`: _status recorded with the analyzed commit SHA_
+- Project: _import in progress — SonarQube Cloud GitHub App installation is
+  pending a GitHub sudo-mode confirmation by the account owner (Dec 17, 2026).
+  The link and gate status will be recorded here as soon as the first
+  Automatic Analysis of `main` completes._
+- Quality gate on `main`: _pending first analysis; the default Sonar way
+  gate is kept unweakened_
 
 <!-- SONAR_LINK -->
 
