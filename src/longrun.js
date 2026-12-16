@@ -7,7 +7,16 @@ const cycleMs = Number(process.env.NIGHT_CYCLE_MS || 600000);
 mkdirSync("runs/longrun", { recursive: true });
 const log = (e) => appendFileSync("runs/longrun/longrun.jsonl", JSON.stringify({ at: new Date().toISOString(), ...e }) + "\n");
 log({ event: "longrun_started", target, cycleMs, pid: process.pid });
+// Resume: continue cycle numbering after the last completed cycle in the
+// existing JSONL (VM restart interrupted cycle 9 -> resume at cycle 10).
+import { readFileSync, existsSync } from "node:fs";
 let cycle = 0;
+if (existsSync("runs/longrun/longrun.jsonl")) {
+  for (const line of readFileSync("runs/longrun/longrun.jsonl", "utf8").split("\n")) {
+    try { const e = JSON.parse(line); if (e.event === "cycle_complete" && e.cycle > cycle) cycle = e.cycle; } catch {}
+  }
+}
+log({ event: "longrun_resumed", resume_from_cycle: cycle, next_cycle: cycle + 1, pid: process.pid });
 for (;;) {
   cycle++;
   try {
