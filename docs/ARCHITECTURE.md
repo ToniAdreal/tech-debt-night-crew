@@ -1,0 +1,3 @@
+# Architecture
+
+Scanner (Agent A) walks the target repo and checkpoints after every file into `runs/<runId>/checkpoint.json`, appending structured events to `run.jsonl`. Fixer (Agent B) applies whitelisted mechanical fixes and hands every security finding to Tirion headlessly (`tirion --prompt`). Verifier accepts a fix only when `node --test` passes. Every fix or handoff gets a SHA-256 sealed receipt. SonarQube Cloud issues are consumed when `SONAR_TOKEN`/`SONAR_PROJECT_KEY` are set; otherwise the crew falls back to local detectors and states that in the Morning Report. Restarting with `resume` skips checkpointed files, which is the pull-the-plug guarantee.

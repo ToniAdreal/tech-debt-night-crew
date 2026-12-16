@@ -1,0 +1,20 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { mkdtempSync, writeFileSync, mkdirSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { runNight } from "../src/runner.js";
+test("pull-the-plug: crash then resume completes without redoing files", async () => {
+  const base = mkdtempSync(join(tmpdir(), "nightcrew-"));
+  const target = join(base, "target"); mkdirSync(target);
+  writeFileSync(join(target, "a.txt"), "eval(x)  \n");
+  writeFileSync(join(target, "b.txt"), "// TODO: later\nconst b = 2;\n");
+  writeFileSync(join(target, "c.txt"), "const c = 3;\n");
+  const runsDir = join(base, "runs");
+  const first = await runNight({ target, runsDir, runId: "t1", killAfter: 1 });
+  assert.equal(first.crashed, true); assert.equal(first.completed, 1);
+  const second = await runNight({ target, runsDir, runId: "t1", resume: true });
+  assert.equal(second.crashed, false);
+  assert.match(second.report, /Morning Report/);
+  assert.match(second.report, /Files scanned: 3/);
+});

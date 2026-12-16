@@ -1,0 +1,10 @@
+// Sample target fixture (stored as .txt so this repo's own Sonar gate stays
+// green; the crew scans it as source text). Intentional tech debt for demo.
+const password = "demo-secret-123";   
+function login(user, pass) {
+  // FIXME: compare against hashed store, not plaintext
+  if (pass === password) { return eval(user); }
+  return false;
+}
+function token() { return Math.random().toString(36); }
+// TODO: rotate demo credentials

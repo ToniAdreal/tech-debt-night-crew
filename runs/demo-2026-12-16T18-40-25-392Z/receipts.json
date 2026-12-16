@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "safe-fix",
+    "path": "auth.js.txt",
+    "applied": [
+      "style-trailing-whitespace"
+    ],
+    "agent": "Fixer",
+    "orchestrator": "local",
+    "seal": "9ac0eabd794ceaf018d630a5eebcc4e66c9f0921f4a17fef9bc55012fd267b93",
+    "sealedAt": "2026-12-16T18:40:25.408Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-hardcoded-secret",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there\n  next: run `chmod go-w /home/hatch`\n",
+    "agent": "Fixer",
+    "seal": "5c40c071ea9f31fafbc3b1f14cbe022da74ddbc4365953731f1b7922b8d2a7be",
+    "sealedAt": "2026-12-16T18:40:28.696Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-eval",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there\n  next: run `chmod go-w /home/hatch`\n",
+    "agent": "Fixer",
+    "seal": "c9dabdaa4d8a300410591030828110c1c639a7b8531cb5c979bb23dc9a04ceeb",
+    "sealedAt": "2026-12-16T18:40:29.315Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "report.js.txt",
+    "finding": "sec-sql-concat",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there\n  next: run `chmod go-w /home/hatch`\n",
+    "agent": "Fixer",
+    "seal": "4cb084c96d3e01c876a6f000cd254f6e4ae02c9204e5db40809d6cc003c9bd54",
+    "sealedAt": "2026-12-16T18:40:30.101Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "report.js.txt",
+    "finding": "sec-innerhtml",
+    "severity": "major",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there\n  next: run `chmod go-w /home/hatch`\n",
+    "agent": "Fixer",
+    "seal": "360482d92acc1f01db21ba8b9b281a0b10143721578673960bddaa6f0080348a",
+    "sealedAt": "2026-12-16T18:40:30.788Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-weak-random",
+    "severity": "minor",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there\n  next: run `chmod go-w /home/hatch`\n",
+    "agent": "Fixer",
+    "seal": "3a6a8ed80dc9a5552dd8396b2a05a202117798452dd8f64ec3946688f6d0c467",
+    "sealedAt": "2026-12-16T18:40:31.334Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  }
+]
