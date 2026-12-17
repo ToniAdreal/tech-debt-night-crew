@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "safe-fix",
+    "path": "auth.js.txt",
+    "applied": [
+      "style-trailing-whitespace"
+    ],
+    "agent": "Fixer",
+    "orchestrator": "local",
+    "seal": "9ac0eabd794ceaf018d630a5eebcc4e66c9f0921f4a17fef9bc55012fd267b93",
+    "sealedAt": "2026-12-17T05:29:45.594Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-hardcoded-secret",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion spawn failed: spawnSync tirion ENOENT",
+    "agent": "Fixer",
+    "seal": "781028d846b0d6b404d5417048d1b496e7723863a0122ce5bec1b5a502ac2c85",
+    "sealedAt": "2026-12-17T05:29:45.682Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-eval",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion spawn failed: spawnSync tirion ENOENT",
+    "agent": "Fixer",
+    "seal": "847e8c6778b12a261c4b2c71551874d695fac48332b07a8967580be2c43fa4e4",
+    "sealedAt": "2026-12-17T05:29:45.696Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "report.js.txt",
+    "finding": "sec-sql-concat",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion spawn failed: spawnSync tirion ENOENT",
+    "agent": "Fixer",
+    "seal": "9df100f406b60db90f45c544f4c2f069571d802c177b5b084995d3675885d921",
+    "sealedAt": "2026-12-17T05:29:45.765Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "report.js.txt",
+    "finding": "sec-innerhtml",
+    "severity": "major",
+    "tirion": "unavailable",
+    "detail": "tirion spawn failed: spawnSync tirion ENOENT",
+    "agent": "Fixer",
+    "seal": "1003dc7f52901476b671f041f26f5d0628af535eff7b74f108c727c0a8369bfe",
+    "sealedAt": "2026-12-17T05:29:45.783Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-weak-random",
+    "severity": "minor",
+    "tirion": "unavailable",
+    "detail": "tirion spawn failed: spawnSync tirion ENOENT",
+    "agent": "Fixer",
+    "seal": "60e58dc744fff279a1f98fb5a3b82f1ac47d01e91a5dbc1e43c4f24c1037c5b1",
+    "sealedAt": "2026-12-17T05:29:45.850Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  }
+]

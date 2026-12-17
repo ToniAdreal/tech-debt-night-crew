@@ -1,0 +1,13 @@
+{"at":"2026-12-16T18:42:46.248Z","event":"longrun_started","target":"fixtures/sample-target","cycleMs":600000,"pid":14071}
+{"at":"2026-12-16T18:42:51.748Z","event":"cycle_complete","cycle":1,"receipts":6,"findings":8}
+{"at":"restart-marker"}
+{"at":"2026-12-16T18:44:20.420Z","event":"longrun_started","target":"fixtures/sample-target","cycleMs":600000,"pid":14890}
+{"at":"2026-12-16T18:44:44.686Z","event":"cycle_complete","cycle":1,"receipts":6,"findings":8}
+{"at":"2026-12-16T18:55:07.640Z","event":"cycle_complete","cycle":2,"receipts":6,"findings":8}
+{"at":"2026-12-16T19:05:34.312Z","event":"cycle_complete","cycle":3,"receipts":6,"findings":8}
+{"at":"2026-12-16T19:15:56.083Z","event":"cycle_complete","cycle":4,"receipts":6,"findings":8}
+{"at":"2026-12-16T19:26:18.806Z","event":"cycle_complete","cycle":5,"receipts":6,"findings":8}
+{"at":"2026-12-16T19:36:53.497Z","event":"cycle_complete","cycle":6,"receipts":6,"findings":8}
+{"at":"2026-12-16T19:47:14.098Z","event":"cycle_complete","cycle":7,"receipts":6,"findings":8}
+{"at":"2026-12-16T19:57:39.811Z","event":"cycle_complete","cycle":8,"receipts":6,"findings":8}
+{"at":"2026-12-16T20:08:22.990Z","event":"cycle_complete","cycle":9,"receipts":6,"findings":8}

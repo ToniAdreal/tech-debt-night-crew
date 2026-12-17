@@ -4,8 +4,13 @@ import { runNight } from "./runner.js";
 import { appendFileSync, mkdirSync } from "node:fs";
 const target = process.env.NIGHT_TARGET || "fixtures/sample-target";
 const cycleMs = Number(process.env.NIGHT_CYCLE_MS || 600000);
-mkdirSync("runs/longrun", { recursive: true });
-const log = (e) => appendFileSync("runs/longrun/longrun.jsonl", JSON.stringify({ at: new Date().toISOString(), ...e }) + "\n");
+try { mkdirSync("runs/longrun", { recursive: true }); } catch {}
+const logBuffer = [];
+const log = (e) => {
+  logBuffer.push(JSON.stringify({ at: new Date().toISOString(), ...e }) + "\n");
+  try { appendFileSync("runs/longrun/longrun.jsonl", logBuffer.join("")); logBuffer.length = 0; }
+  catch { /* write window closed (EDQUOT); buffer and retry on next log call */ }
+};
 log({ event: "longrun_started", target, cycleMs, pid: process.pid });
 // Resume: continue cycle numbering after the last completed cycle in the
 // existing JSONL (VM restart interrupted cycle 9 -> resume at cycle 10).

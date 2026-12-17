@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "safe-fix",
+    "path": "auth.js.txt",
+    "applied": [
+      "style-trailing-whitespace"
+    ],
+    "agent": "Fixer",
+    "orchestrator": "local",
+    "seal": "9ac0eabd794ceaf018d630a5eebcc4e66c9f0921f4a17fef9bc55012fd267b93",
+    "sealedAt": "2026-12-16T22:36:13.544Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-hardcoded-secret",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: Tirion's record of /home/hatch/workspace/web3-bounty-operations/work/night-shift/repo no longer matches the folder there, which is on another volume than the one workspace 74d6f6f9cae40c1372736df2f73bdabc was recorded on: if it is the same folder, run `tirion workspaces relink 74d6f6f9cae40c1",
+    "agent": "Fixer",
+    "seal": "f905a03761eb46a96de5d29b74eab2487b5a84ec750d339a63b64f3fd6b0a622",
+    "sealedAt": "2026-12-16T22:36:16.027Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-eval",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: Tirion's record of /home/hatch/workspace/web3-bounty-operations/work/night-shift/repo no longer matches the folder there, which is on another volume than the one workspace 74d6f6f9cae40c1372736df2f73bdabc was recorded on: if it is the same folder, run `tirion workspaces relink 74d6f6f9cae40c1",
+    "agent": "Fixer",
+    "seal": "d1b227bda7ace3aa1abb74bc3d3fa9129894ab3ec46e0b3de561938ab1f0b787",
+    "sealedAt": "2026-12-16T22:36:16.326Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "report.js.txt",
+    "finding": "sec-sql-concat",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: Tirion's record of /home/hatch/workspace/web3-bounty-operations/work/night-shift/repo no longer matches the folder there, which is on another volume than the one workspace 74d6f6f9cae40c1372736df2f73bdabc was recorded on: if it is the same folder, run `tirion workspaces relink 74d6f6f9cae40c1",
+    "agent": "Fixer",
+    "seal": "0cf50f125a152dabfbdded5f92466b6943d2db1789519da56774794365fe973d",
+    "sealedAt": "2026-12-16T22:36:16.548Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "report.js.txt",
+    "finding": "sec-innerhtml",
+    "severity": "major",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: Tirion's record of /home/hatch/workspace/web3-bounty-operations/work/night-shift/repo no longer matches the folder there, which is on another volume than the one workspace 74d6f6f9cae40c1372736df2f73bdabc was recorded on: if it is the same folder, run `tirion workspaces relink 74d6f6f9cae40c1",
+    "agent": "Fixer",
+    "seal": "26519f9048105afe34c5f632e5fb6dbcb58e6d2dd0097a6d003b5a6885b67212",
+    "sealedAt": "2026-12-16T22:36:16.755Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-weak-random",
+    "severity": "minor",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: Tirion's record of /home/hatch/workspace/web3-bounty-operations/work/night-shift/repo no longer matches the folder there, which is on another volume than the one workspace 74d6f6f9cae40c1372736df2f73bdabc was recorded on: if it is the same folder, run `tirion workspaces relink 74d6f6f9cae40c1",
+    "agent": "Fixer",
+    "seal": "b7c22ada622e4171421fa5f14cc723aa188fcb9f83760c88d22cf85ea0de9bc6",
+    "sealedAt": "2026-12-16T22:36:16.957Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  }
+]

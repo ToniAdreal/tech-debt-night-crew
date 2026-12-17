@@ -1,4 +1,4 @@
-function render(el, html) { el.innerHTML = html; }
-function q(db, id) { return db.query("SELECT * FROM t WHERE id=" + id); }
+function render(el, html) { el.textContent = html; }
+function q(db, id) { return db.query("SELECT * FROM t WHERE id=?", [id]); }
 const duplicatedComputation = computeTotalsForReport();
 const duplicatedComputation2 = computeTotalsForReport();

@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "safe-fix",
+    "path": "auth.js.txt",
+    "applied": [
+      "style-trailing-whitespace"
+    ],
+    "agent": "Fixer",
+    "orchestrator": "local",
+    "seal": "9ac0eabd794ceaf018d630a5eebcc4e66c9f0921f4a17fef9bc55012fd267b93",
+    "sealedAt": "2026-12-17T06:42:32.632Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-hardcoded-secret",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion spawn failed: spawnSync /home/hatch/workspace/web3-bounty-operations/work/night-shift/scratch-precheck/tirion-install/bin/tirion ETIMEDOUT",
+    "agent": "Fixer",
+    "seal": "75b12817f3269cb5a9f54111bfc39704c79664e969f1a8002b02896d54664307",
+    "sealedAt": "2026-12-17T06:44:38.087Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-eval",
+    "severity": "critical",
+    "tirion": "fix-proposed",
+    "detail": "Fixed `fixtures/sample-target/auth.js.txt:6`: replaced `eval(user)` with `user`.\n\nSuccessful login now returns the input without executing it; incorrect passwords still return `false`.\n\nVerification: all 10 tests passed, plus targeted login and code-injection checks.\ntirion: session sess_113d083acd473721\ntool: glob, **/auth.js.txt\ntool: read_slice, fixtures/sample-target/auth.js.txt\ntool: read_slice, package.json\ntool: grep, eval|auth.js.txt|login\\(\ntool: apply_patch, fixtures/sample-target/auth.js.txt\npermission: shell, allowed once without asking\npermission: shell, allowed once without asking\ntool: shell, npm test && node --input-type=module -e 'import assert from \"node:assert/strict\"; import { readFileSync } from \"node:fs\"; import vm from \"node:vm\"; const source = readFileSync(\"fixtures/sample-target/auth.js.txt\", \"utf8\"); const context = vm.createContext({}); vm.runInContext(source, context); assert.equal(vm.runInContext(\"login(\\\"alice\\\", password)\", context), \"alice\"); assert.equal(vm.runInContext(\"login(\\\"alice\\\", \\\"wrong\\\")\", context), false); assert.equal(vm.runInContext(\"login(\\\"globalThis.executed = true\\\", password)\", context), \"globalThis.executed = true\"); assert.equal(context.executed, undefined); assert.equal(vm.runInContext(\"login(42, password)\", context), 42); console.log(\"Auth regression checks passed\");'\ntirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session\ntirion: completed in 1m 42s, 6 tool calls, 2 files, gpt-6.1-sol, 65,370 input and 657 output tokens, $0.04, session sess_113d083acd473721\n",
+    "agent": "Fixer",
+    "seal": "758c98c8a4ad9e4f5bcd34928afefd63a5f7e7f678e5a2daa050ba1808f9a597",
+    "sealedAt": "2026-12-17T06:46:32.506Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "report.js.txt",
+    "finding": "sec-sql-concat",
+    "severity": "critical",
+    "tirion": "fix-proposed",
+    "detail": "Updated `fixtures/sample-target/report.js.txt:2` to use a parameterized query instead of SQL concatenation. No unrelated changes.\n\nAssumes `db.query` supports `?` placeholders and a parameter array.\n\n`npm test`: all 10 tests passed.\ntirion: session sess_43096f76e73eb201\ntool: glob, **/report.js.txt\ntool: read_slice, fixtures/sample-target/report.js.txt\ntool: read_slice, package.json\ntool: grep, report.js.txt|SELECT \\* FROM t|db.query\ntool: apply_patch, fixtures/sample-target/report.js.txt\npermission: shell, allowed once without asking\ntool: shell, npm test\ntirion: completed in 59s, 6 tool calls, 2 files, gpt-6.1-sol, 59,779 input and 363 output tokens, $0.01, session sess_43096f76e73eb201\n",
+    "agent": "Fixer",
+    "seal": "23a85633c479e8d3667354ed1fc599f0bfd0c41cd8315b624c4840145ae195e5",
+    "sealedAt": "2026-12-17T06:47:46.318Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "report.js.txt",
+    "finding": "sec-innerhtml",
+    "severity": "major",
+    "tirion": "fix-proposed",
+    "detail": "Changed `fixtures/sample-target/report.js.txt:1` from `innerHTML` to `textContent`, preventing HTML execution. Other code is unchanged.\n\nAssumption: content should display as text; HTML markup now appears literally rather than rendering.\n\nAll 10 tests and targeted render checks passed.\ntirion: session sess_2fe2eb592f44589f\ntool: glob, **/report.js.txt\ntool: read_slice\ntool: grep, innerHTML|textContent|report.js.txt|DOMPurify\ntool: glob, tests/*.test.js\ntool: read_slice, tests/detectors.test.js\ntool: apply_patch, fixtures/sample-target/report.js.txt\npermission: shell, allowed once without asking\npermission: shell, allowed once without asking\ntool: shell, npm test && node --input-type=module -e 'import { readFileSync } from \"node:fs\"; import vm from \"node:vm\"; import assert from \"node:assert/strict\"; const source = readFileSync(\"fixtures/sample-target/report.js.txt\", \"utf8\").split(\"\\n\")[0]; const context = vm.createContext({}); vm.runInContext(source, context); for (const value of [\"Report totals\", \"<img src=x onerror=alert(1)>\", \"\"]) { const el = { set innerHTML(_) { throw new Error(\"Unsafe HTML sink\"); } }; context.render(el, value); assert.equal(el.textContent, value); } console.log(\"Render regression checks passed\");'\ntirion: completed in 1m 28s, 7 tool calls, 3 files, gpt-6.1-sol, 72,709 input and 659 output tokens, $0.02, session sess_2fe2eb592f44589f\n",
+    "agent": "Fixer",
+    "seal": "8a04bde9af590178081f5084eba3c975c03050f99c710dc54589de9d99ce07d9",
+    "sealedAt": "2026-12-17T06:49:25.507Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-weak-random",
+    "severity": "minor",
+    "tirion": "fix-proposed",
+    "detail": "Updated `fixtures/sample-target/auth.js.txt:9` to use cryptographically secure randomness, retaining the `0.`-prefixed base-36 string format.\n\nValidation: all 10 tests passed; an additional check verified token format and uniqueness across 1,000 tokens.\ntirion: session sess_00dad3c5b919d3db\ntool: glob, **/auth.js.txt\ntool: read_slice, fixtures/sample-target/auth.js.txt\ntool: read_slice, package.json\ntool: grep, token\\(|auth\\.js|Math.random\ntool: apply_patch, fixtures/sample-target/auth.js.txt\npermission: shell, allowed once without asking\npermission: shell, allowed once without asking\ntool: shell, npm test && node --input-type=module -e \"import { readFileSync } from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict'; const context = vm.createContext({ crypto }); vm.runInContext(readFileSync('fixtures/sample-target/auth.js.txt', 'utf8'), context); const tokens = Array.from({ length: 1000 }, () => context.token()); assert(tokens.every(token => /^0\\\\.[0-9a-z]+$/.test(token))); assert.equal(new Set(tokens).size, tokens.length);\"\ntirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session\ntirion: completed in 1m 33s, 6 tool calls, 2 files, gpt-6.1-sol, 63,244 input and 745 output tokens, $0.02, session sess_00dad3c5b919d3db\n",
+    "agent": "Fixer",
+    "seal": "65d64d37c7142c32cd89c22861f05874f5a1af793c1b4a32a8fc2ee572f58f08",
+    "sealedAt": "2026-12-17T06:51:13.504Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  }
+]

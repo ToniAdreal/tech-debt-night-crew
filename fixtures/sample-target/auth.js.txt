@@ -3,8 +3,8 @@
 const password = "demo-secret-123";   
 function login(user, pass) {
   // FIXME: compare against hashed store, not plaintext
-  if (pass === password) { return eval(user); }
+  if (pass === password) { return user; }
   return false;
 }
-function token() { return Math.random().toString(36); }
+function token() { return '0.' + crypto.getRandomValues(new BigUint64Array(1))[0].toString(36); }
 // TODO: rotate demo credentials

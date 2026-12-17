@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "safe-fix",
+    "path": "auth.js.txt",
+    "applied": [
+      "style-trailing-whitespace"
+    ],
+    "agent": "Fixer",
+    "orchestrator": "local",
+    "seal": "9ac0eabd794ceaf018d630a5eebcc4e66c9f0921f4a17fef9bc55012fd267b93",
+    "sealedAt": "2026-12-16T22:11:13.695Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-hardcoded-secret",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: other accounts can rename or replace ~/workspace/web3-bounty-operations/work/night-shift/scratch-precheck/tirion-install/home/workspaces because they can write to ~, so Tirion does not keep its files there\n  next: run `chmod go-w /home/hatch`\n",
+    "agent": "Fixer",
+    "seal": "cce4e22aa143107989c798777e41e30856871dc195076ed5c04b8501e6ed67da",
+    "sealedAt": "2026-12-16T22:11:18.363Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-eval",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: other accounts can rename or replace ~/workspace/web3-bounty-operations/work/night-shift/scratch-precheck/tirion-install/home/workspaces because they can write to ~, so Tirion does not keep its files there\n  next: run `chmod go-w /home/hatch`\n",
+    "agent": "Fixer",
+    "seal": "32937e5a4615e6706c34e3fedf253d52a44ef3e8a669d91bfdaf8af0e6cb94bf",
+    "sealedAt": "2026-12-16T22:11:19.097Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "report.js.txt",
+    "finding": "sec-sql-concat",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: other accounts can rename or replace ~/workspace/web3-bounty-operations/work/night-shift/scratch-precheck/tirion-install/home/workspaces because they can write to ~, so Tirion does not keep its files there\n  next: run `chmod go-w /home/hatch`\n",
+    "agent": "Fixer",
+    "seal": "ee715bd93d5deb779c33bf7a7981fb70cdf3772b97c3fc7cd6436118e64e1644",
+    "sealedAt": "2026-12-16T22:11:20.308Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "report.js.txt",
+    "finding": "sec-innerhtml",
+    "severity": "major",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: other accounts can rename or replace ~/workspace/web3-bounty-operations/work/night-shift/scratch-precheck/tirion-install/home/workspaces because they can write to ~, so Tirion does not keep its files there\n  next: run `chmod go-w /home/hatch`\n",
+    "agent": "Fixer",
+    "seal": "07391b2db41e2693703db0c000412a619844932ae2278e87d78dfd4c952903d5",
+    "sealedAt": "2026-12-16T22:11:21.024Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-weak-random",
+    "severity": "minor",
+    "tirion": "unavailable",
+    "detail": "tirion exit 1: error: other accounts can rename or replace ~/workspace/web3-bounty-operations/work/night-shift/scratch-precheck/tirion-install/home/workspaces because they can write to ~, so Tirion does not keep its files there\n  next: run `chmod go-w /home/hatch`\n",
+    "agent": "Fixer",
+    "seal": "0b84047099e2927decc893ed6c455cd4f78dc95b2ea74c3b82101ade5f5515c7",
+    "sealedAt": "2026-12-16T22:11:21.581Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  }
+]

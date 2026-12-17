@@ -1,0 +1,5 @@
+{"at":"2026-12-17T06:41:11.530Z","event":"run_started","target":"fixtures/sample-target"}
+{"at":"2026-12-17T06:41:11.544Z","event":"scan_complete","files":3}
+{"at":"2026-12-17T06:41:11.546Z","event":"sonar_checked","source":"local-fallback","gate":"UNKNOWN","issues":0}
+{"at":"2026-12-17T06:41:15.004Z","event":"fixes_verified","receipts":6,"accepted":6}
+{"at":"2026-12-17T06:41:15.007Z","event":"run_complete","report":"MORNING_REPORT.md"}

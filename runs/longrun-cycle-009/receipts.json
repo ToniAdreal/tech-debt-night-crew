@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "safe-fix",
+    "path": "auth.js.txt",
+    "applied": [
+      "style-trailing-whitespace"
+    ],
+    "agent": "Fixer",
+    "orchestrator": "local",
+    "seal": "9ac0eabd794ceaf018d630a5eebcc4e66c9f0921f4a17fef9bc55012fd267b93",
+    "sealedAt": "2026-12-16T20:07:39.836Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-hardcoded-secret",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion: no model provider configured (run `tirion auth login --setup` or `tirion auth set <provider>`)",
+    "agent": "Fixer",
+    "seal": "a3610b29179296e2145d1b274cf09018cdfccd3c5c5ccb9cf592c31e78ecb679",
+    "sealedAt": "2026-12-16T20:07:51.392Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-eval",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion: no model provider configured (run `tirion auth login --setup` or `tirion auth set <provider>`)",
+    "agent": "Fixer",
+    "seal": "91cc4b2826f982ee30516e7457b9b04ebaebb0fc2ff3f886bf58d95d7f1a1a16",
+    "sealedAt": "2026-12-16T20:07:56.570Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "report.js.txt",
+    "finding": "sec-sql-concat",
+    "severity": "critical",
+    "tirion": "unavailable",
+    "detail": "tirion: no model provider configured (run `tirion auth login --setup` or `tirion auth set <provider>`)",
+    "agent": "Fixer",
+    "seal": "f4d98dc7e9bc8e69792a7d3c0c0a9d2dae4b64c5e8c43aa9d46cc521d241ceef",
+    "sealedAt": "2026-12-16T20:08:02.888Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "report.js.txt",
+    "finding": "sec-innerhtml",
+    "severity": "major",
+    "tirion": "unavailable",
+    "detail": "tirion: no model provider configured (run `tirion auth login --setup` or `tirion auth set <provider>`)",
+    "agent": "Fixer",
+    "seal": "3117fdffd9925dd5ec8ed9766400f4c645caecab5dbec98831c2d2b98c56c967",
+    "sealedAt": "2026-12-16T20:08:09.288Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  },
+  {
+    "kind": "security-handoff",
+    "path": "auth.js.txt",
+    "finding": "sec-weak-random",
+    "severity": "minor",
+    "tirion": "unavailable",
+    "detail": "tirion: no model provider configured (run `tirion auth login --setup` or `tirion auth set <provider>`)",
+    "agent": "Fixer",
+    "seal": "7772ab7d4ca8ac9560984aaa6e18bb5ed8069cded7648869ac4fd23c1a4ecc8b",
+    "sealedAt": "2026-12-16T20:08:14.085Z",
+    "verifier": "accepted",
+    "testDetail": "node --test passed"
+  }
+]
