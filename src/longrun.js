@@ -11,7 +11,7 @@ const log = (e) => {
   try { appendFileSync("runs/longrun/longrun.jsonl", logBuffer.join("")); logBuffer.length = 0; }
   catch { /* write window closed (EDQUOT); buffer and retry on next log call */ }
 };
-log({ event: "longrun_started", target, cycleMs, pid: process.pid });
+log({ event: "longrun_started", target, cycleMs, pid: process.pid, omegaConnected: Boolean(process.env.OMEGA_CONNECTED) });
 // Resume: continue cycle numbering after the last completed cycle in the
 // existing JSONL (VM restart interrupted cycle 9 -> resume at cycle 10).
 import { readFileSync, existsSync } from "node:fs";
@@ -26,7 +26,7 @@ for (;;) {
   cycle++;
   try {
     const r = await runNight({ target, runId: `longrun-cycle-${String(cycle).padStart(3, "0")}` });
-    log({ event: "cycle_complete", cycle, receipts: r.receipts?.length ?? 0, findings: r.plan?.totalFindings ?? 0 });
+    log({ event: "cycle_complete", cycle, receipts: r.receipts?.length ?? 0, findings: r.plan?.totalFindings ?? 0, omega: r.omega ? (r.omega.ok ? "reviewed" : "unavailable") : "not-connected", omegaSession: r.omega?.sessionId ?? null });
   } catch (err) {
     log({ event: "cycle_error", cycle, error: String(err?.message || err) });
   }

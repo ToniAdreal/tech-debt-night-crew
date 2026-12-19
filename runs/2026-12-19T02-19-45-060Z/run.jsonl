@@ -1,0 +1,6 @@
+{"at":"2026-12-19T02:19:45.061Z","event":"run_started","target":"fixtures/sample-target"}
+{"at":"2026-12-19T02:19:45.065Z","event":"scan_complete","files":3}
+{"at":"2026-12-19T02:19:45.065Z","event":"sonar_checked","source":"local-fallback","gate":"UNKNOWN","issues":0}
+{"at":"2026-12-19T02:21:36.353Z","event":"omega_reviewed","ok":true,"session":"run_f1f8e54b-aba2-48bb-90a8-93b000bd8900"}
+{"at":"2026-12-19T02:22:16.890Z","event":"fixes_verified","receipts":3,"accepted":3}
+{"at":"2026-12-19T02:22:16.890Z","event":"run_complete","report":"MORNING_REPORT.md"}

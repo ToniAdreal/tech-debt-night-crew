@@ -1,0 +1,14 @@
+# write-window probe
+# probe2
+{"at":"2026-12-18T08:07:03Z","event":"supervisor_started","detail":"target_seconds=21900 pid=1828"}
+{"at":"2026-12-18T08:07:03Z","event":"longrun_launch","detail":"elapsed=0 remaining=21900"}
+{"at":"2026-12-18T12:04:56Z","event":"supervisor_started","detail":"target_seconds=21900 pid=2439"}
+{"at":"2026-12-18T12:04:57Z","event":"longrun_launch","detail":"elapsed=0 remaining=21900"}
+{"at":"2026-12-18T20:12:24Z","event":"supervisor_started","detail":"target_seconds=21900 pid=2042 segment_start=1797624744"}
+{"at":"2026-12-18T20:12:24Z","event":"longrun_launch","detail":"elapsed=0 remaining=21900"}
+{"at":"2026-12-18T22:12:18Z","event":"supervisor_started","detail":"target_seconds=21900 pid=1723 segment_start=1797624744"}
+{"at":"2026-12-18T22:12:18Z","event":"longrun_launch","detail":"elapsed=7194 remaining=14706"}
+{"at":"2026-12-19T00:24:09Z","event":"supervisor_started","detail":"target_seconds=21900 pid=1827 segment_start=1797624744"}
+{"at":"2026-12-19T00:24:09Z","event":"longrun_launch","detail":"elapsed=15105 remaining=6795"}
+{"at":"2026-12-19T02:17:24Z","event":"longrun_exited","detail":"rc=124 elapsed=21900"}
+{"at":"2026-12-19T02:17:24Z","event":"supervisor_complete","detail":"elapsed=21900"}
